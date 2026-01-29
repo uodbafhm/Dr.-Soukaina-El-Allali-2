@@ -1,0 +1,7 @@
+{
+  "name": "Dr. Soukaina El Allali - Cabinet Dentaire",
+  "description": "Site web professionnel pour le cabinet dentaire du Dr. Soukaina El Allali à Tétouan. Prenez rendez-vous en ligne pour vos soins dentaires, blanchiment, implants et orthodontie.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
